@@ -1,0 +1,16 @@
+{
+  "name": "link-entries",
+  "version": "1.0.0",
+  "description": "Generic script to link entries in Contentful",
+  "type": "module",
+  "main": "link-entries.js",
+  "scripts": {
+    "start": "node link-entries.js"
+  },
+  "dependencies": {
+    "contentful-management": "^11.36.3",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "undici": "^6.19.8"
+  }
+}
